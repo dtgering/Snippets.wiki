@@ -1,8 +1,8 @@
 Welcome to the hello-world wiki!
 
 ## I/O methods:
-> [Write a numpy array](https://github.com/dtgering/hello-world/blob/main/save_array.py)
-Do this to write it.
+* [Write a numpy array](https://github.com/dtgering/hello-world/blob/main/save_array.py)
+Do this to save an array to disk. It's useful for reading it later, unless the disk crashes.
 * Read a numpy array.
 
 ## Display methods:
