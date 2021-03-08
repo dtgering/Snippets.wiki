@@ -1,3 +1,3 @@
 I/O methods:
-* Writing a numpy array [This is the link](This is the url)
+* Writing a numpy array [Write a numpy array](https://github.com/dtgering/hello-world/blob/main/save_array.py)
 * Reading a numpy array.
