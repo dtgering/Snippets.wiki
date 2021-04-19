@@ -1,1 +1,1 @@
-* **example_snippet_name** gering, datta
+* **example_snippet_name:** gering, datta
